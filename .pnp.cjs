@@ -29,8 +29,8 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/eslint-parser", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.6"],\
-          ["@babel/preset-react", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.5"],\
+          ["@babel/eslint-parser", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17"],\
+          ["@babel/preset-react", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17"],\
           ["@brummelte/eslint-config", "workspace:."],\
           ["@rushstack/eslint-patch", "npm:1.15.0"],\
           ["@semantic-release/changelog", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:6.0.3"],\
@@ -109,6 +109,16 @@ const RAW_RUNTIME_STATE =
           ["picocolors", "npm:1.1.1"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-code-frame-npm-7.29.17-b428320ec4-be10e7b2f6.zip/node_modules/@babel/code-frame/",\
+        "packageDependencies": [\
+          ["@babel/code-frame", "npm:7.29.17"],\
+          ["@babel/helper-validator-identifier", "npm:7.29.17"],\
+          ["js-tokens", "npm:4.0.0"],\
+          ["picocolors", "npm:1.1.1"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@babel/compat-data", [\
@@ -174,18 +184,18 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/eslint-parser", [\
-      ["npm:7.28.6", {\
-        "packageLocation": "./.yarn/cache/@babel-eslint-parser-npm-7.28.6-837cc7921d-58a85f67a0.zip/node_modules/@babel/eslint-parser/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-eslint-parser-npm-7.29.17-5c2cec48c2-e96253e06c.zip/node_modules/@babel/eslint-parser/",\
         "packageDependencies": [\
-          ["@babel/eslint-parser", "npm:7.28.6"]\
+          ["@babel/eslint-parser", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.6", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-eslint-parser-virtual-d8aaed1a39/0/cache/@babel-eslint-parser-npm-7.28.6-837cc7921d-58a85f67a0.zip/node_modules/@babel/eslint-parser/",\
+      ["virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-eslint-parser-virtual-bc6b8a612e/0/cache/@babel-eslint-parser-npm-7.29.17-5c2cec48c2-e96253e06c.zip/node_modules/@babel/eslint-parser/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/eslint-parser", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.6"],\
+          ["@babel/eslint-parser", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17"],\
           ["@nicolo-ribaudo/eslint-scope-5-internals", "npm:5.1.1-v1"],\
           ["@types/babel__core", null],\
           ["@types/eslint", null],\
@@ -250,14 +260,26 @@ const RAW_RUNTIME_STATE =
           ["jsesc", "npm:3.0.2"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-generator-npm-7.29.17-1eb7cc303a-70dd1e3cf9.zip/node_modules/@babel/generator/",\
+        "packageDependencies": [\
+          ["@babel/generator", "npm:7.29.17"],\
+          ["@babel/parser", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"],\
+          ["@jridgewell/gen-mapping", "npm:0.3.12"],\
+          ["@jridgewell/trace-mapping", "npm:0.3.29"],\
+          ["jsesc", "npm:3.0.2"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@babel/helper-annotate-as-pure", [\
-      ["npm:7.27.3", {\
-        "packageLocation": "./.yarn/cache/@babel-helper-annotate-as-pure-npm-7.27.3-d8daa5b949-94996ce0a0.zip/node_modules/@babel/helper-annotate-as-pure/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-annotate-as-pure-npm-7.29.17-86020c8bfc-73f8deef58.zip/node_modules/@babel/helper-annotate-as-pure/",\
         "packageDependencies": [\
-          ["@babel/helper-annotate-as-pure", "npm:7.27.3"],\
-          ["@babel/types", "npm:7.27.6"]\
+          ["@babel/helper-annotate-as-pure", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -295,6 +317,13 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-globals", "npm:7.28.0"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-globals-npm-7.29.17-2f00e812c5-badf1ee3d3.zip/node_modules/@babel/helper-globals/",\
+        "packageDependencies": [\
+          ["@babel/helper-globals", "npm:7.29.17"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@babel/helper-module-imports", [\
@@ -313,6 +342,15 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-module-imports", "npm:7.28.6"],\
           ["@babel/traverse", "npm:7.28.6"],\
           ["@babel/types", "npm:7.28.6"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-module-imports-npm-7.29.17-fe4981e21b-dceb2b2beb.zip/node_modules/@babel/helper-module-imports/",\
+        "packageDependencies": [\
+          ["@babel/helper-module-imports", "npm:7.29.17"],\
+          ["@babel/traverse", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -366,10 +404,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/helper-plugin-utils", [\
-      ["npm:7.27.1", {\
-        "packageLocation": "./.yarn/cache/@babel-helper-plugin-utils-npm-7.27.1-4f91e7999b-94cf22c81a.zip/node_modules/@babel/helper-plugin-utils/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-plugin-utils-npm-7.29.17-b7fa2b60e9-29ec715e68.zip/node_modules/@babel/helper-plugin-utils/",\
         "packageDependencies": [\
-          ["@babel/helper-plugin-utils", "npm:7.27.1"]\
+          ["@babel/helper-plugin-utils", "npm:7.29.17"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -379,6 +417,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@babel-helper-string-parser-npm-7.27.1-d1471e0598-8bda3448e0.zip/node_modules/@babel/helper-string-parser/",\
         "packageDependencies": [\
           ["@babel/helper-string-parser", "npm:7.27.1"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-string-parser-npm-7.29.17-6447624c79-f1e865b920.zip/node_modules/@babel/helper-string-parser/",\
+        "packageDependencies": [\
+          ["@babel/helper-string-parser", "npm:7.29.17"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -404,6 +449,13 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-validator-identifier", "npm:7.28.5"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-validator-identifier-npm-7.29.17-ab4a8728a0-548eca4c37.zip/node_modules/@babel/helper-validator-identifier/",\
+        "packageDependencies": [\
+          ["@babel/helper-validator-identifier", "npm:7.29.17"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@babel/helper-validator-option", [\
@@ -411,6 +463,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@babel-helper-validator-option-npm-7.27.1-7c563f0423-6fec5f006e.zip/node_modules/@babel/helper-validator-option/",\
         "packageDependencies": [\
           ["@babel/helper-validator-option", "npm:7.27.1"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-helper-validator-option-npm-7.29.17-eae81226c6-047850c2b0.zip/node_modules/@babel/helper-validator-option/",\
+        "packageDependencies": [\
+          ["@babel/helper-validator-option", "npm:7.29.17"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -479,22 +538,30 @@ const RAW_RUNTIME_STATE =
           ["@babel/types", "npm:7.28.6"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-parser-npm-7.29.17-c6214b897d-81c4c1bba9.zip/node_modules/@babel/parser/",\
+        "packageDependencies": [\
+          ["@babel/parser", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@babel/plugin-syntax-jsx", [\
-      ["npm:7.27.1", {\
-        "packageLocation": "./.yarn/cache/@babel-plugin-syntax-jsx-npm-7.27.1-2f6039b8f0-bc5afe6a45.zip/node_modules/@babel/plugin-syntax-jsx/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-plugin-syntax-jsx-npm-7.29.17-9386e31cc4-e85186b41d.zip/node_modules/@babel/plugin-syntax-jsx/",\
         "packageDependencies": [\
-          ["@babel/plugin-syntax-jsx", "npm:7.27.1"]\
+          ["@babel/plugin-syntax-jsx", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:f160b35b7fc2cf4167eccb38c0a01058352a8cbcc462d334fe32a1ff2d6fc4c5f802f97f65ea7fb2ce1afea55ffafcaa9cc9da6b65a3e49d50cf67ab4806c514#npm:7.27.1", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-plugin-syntax-jsx-virtual-eafc9d1a37/0/cache/@babel-plugin-syntax-jsx-npm-7.27.1-2f6039b8f0-bc5afe6a45.zip/node_modules/@babel/plugin-syntax-jsx/",\
+      ["virtual:c31072eebc563fbddc93778bb0c717451376018fa94178bad22e65168d5308a36baf1f06eb817576b9b432dd39ce1c53a1b6000f58c505b105dc1f39fe8b7362#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-plugin-syntax-jsx-virtual-9451d9e654/0/cache/@babel-plugin-syntax-jsx-npm-7.29.17-9386e31cc4-e85186b41d.zip/node_modules/@babel/plugin-syntax-jsx/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/helper-plugin-utils", "npm:7.27.1"],\
-          ["@babel/plugin-syntax-jsx", "virtual:f160b35b7fc2cf4167eccb38c0a01058352a8cbcc462d334fe32a1ff2d6fc4c5f802f97f65ea7fb2ce1afea55ffafcaa9cc9da6b65a3e49d50cf67ab4806c514#npm:7.27.1"],\
+          ["@babel/helper-plugin-utils", "npm:7.29.17"],\
+          ["@babel/plugin-syntax-jsx", "virtual:c31072eebc563fbddc93778bb0c717451376018fa94178bad22e65168d5308a36baf1f06eb817576b9b432dd39ce1c53a1b6000f58c505b105dc1f39fe8b7362#npm:7.29.17"],\
           ["@types/babel__core", null]\
         ],\
         "packagePeers": [\
@@ -505,19 +572,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/plugin-transform-react-display-name", [\
-      ["npm:7.28.0", {\
-        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-display-name-npm-7.28.0-0bf8b6c694-f5f86d2ad9.zip/node_modules/@babel/plugin-transform-react-display-name/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-display-name-npm-7.29.17-c89b70f967-aee90992d4.zip/node_modules/@babel/plugin-transform-react-display-name/",\
         "packageDependencies": [\
-          ["@babel/plugin-transform-react-display-name", "npm:7.28.0"]\
+          ["@babel/plugin-transform-react-display-name", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.28.0", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-display-name-virtual-b668bddd63/0/cache/@babel-plugin-transform-react-display-name-npm-7.28.0-0bf8b6c694-f5f86d2ad9.zip/node_modules/@babel/plugin-transform-react-display-name/",\
+      ["virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-display-name-virtual-cb21ccdae7/0/cache/@babel-plugin-transform-react-display-name-npm-7.29.17-c89b70f967-aee90992d4.zip/node_modules/@babel/plugin-transform-react-display-name/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/helper-plugin-utils", "npm:7.27.1"],\
-          ["@babel/plugin-transform-react-display-name", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.28.0"],\
+          ["@babel/helper-plugin-utils", "npm:7.29.17"],\
+          ["@babel/plugin-transform-react-display-name", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
           ["@types/babel__core", null]\
         ],\
         "packagePeers": [\
@@ -528,23 +595,23 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/plugin-transform-react-jsx", [\
-      ["npm:7.27.1", {\
-        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-jsx-npm-7.27.1-a79a899a4d-1a08637c39.zip/node_modules/@babel/plugin-transform-react-jsx/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-jsx-npm-7.29.17-e72843d6f5-f8a4482965.zip/node_modules/@babel/plugin-transform-react-jsx/",\
         "packageDependencies": [\
-          ["@babel/plugin-transform-react-jsx", "npm:7.27.1"]\
+          ["@babel/plugin-transform-react-jsx", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-jsx-virtual-f160b35b7f/0/cache/@babel-plugin-transform-react-jsx-npm-7.27.1-a79a899a4d-1a08637c39.zip/node_modules/@babel/plugin-transform-react-jsx/",\
+      ["virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-jsx-virtual-c31072eebc/0/cache/@babel-plugin-transform-react-jsx-npm-7.29.17-e72843d6f5-f8a4482965.zip/node_modules/@babel/plugin-transform-react-jsx/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/helper-annotate-as-pure", "npm:7.27.3"],\
-          ["@babel/helper-module-imports", "npm:7.27.1"],\
-          ["@babel/helper-plugin-utils", "npm:7.27.1"],\
-          ["@babel/plugin-syntax-jsx", "virtual:f160b35b7fc2cf4167eccb38c0a01058352a8cbcc462d334fe32a1ff2d6fc4c5f802f97f65ea7fb2ce1afea55ffafcaa9cc9da6b65a3e49d50cf67ab4806c514#npm:7.27.1"],\
-          ["@babel/plugin-transform-react-jsx", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
-          ["@babel/types", "npm:7.27.6"],\
+          ["@babel/helper-annotate-as-pure", "npm:7.29.17"],\
+          ["@babel/helper-module-imports", "npm:7.29.17"],\
+          ["@babel/helper-plugin-utils", "npm:7.29.17"],\
+          ["@babel/plugin-syntax-jsx", "virtual:c31072eebc563fbddc93778bb0c717451376018fa94178bad22e65168d5308a36baf1f06eb817576b9b432dd39ce1c53a1b6000f58c505b105dc1f39fe8b7362#npm:7.29.17"],\
+          ["@babel/plugin-transform-react-jsx", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"],\
           ["@types/babel__core", null]\
         ],\
         "packagePeers": [\
@@ -555,19 +622,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/plugin-transform-react-jsx-development", [\
-      ["npm:7.27.1", {\
-        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-jsx-development-npm-7.27.1-c6780deed1-eb8c4b6a79.zip/node_modules/@babel/plugin-transform-react-jsx-development/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-jsx-development-npm-7.29.17-0dc6d6ced7-4caf117876.zip/node_modules/@babel/plugin-transform-react-jsx-development/",\
         "packageDependencies": [\
-          ["@babel/plugin-transform-react-jsx-development", "npm:7.27.1"]\
+          ["@babel/plugin-transform-react-jsx-development", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-jsx-development-virtual-d6153a91cd/0/cache/@babel-plugin-transform-react-jsx-development-npm-7.27.1-c6780deed1-eb8c4b6a79.zip/node_modules/@babel/plugin-transform-react-jsx-development/",\
+      ["virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-jsx-development-virtual-2ec6de9149/0/cache/@babel-plugin-transform-react-jsx-development-npm-7.29.17-0dc6d6ced7-4caf117876.zip/node_modules/@babel/plugin-transform-react-jsx-development/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/plugin-transform-react-jsx", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
-          ["@babel/plugin-transform-react-jsx-development", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
+          ["@babel/plugin-transform-react-jsx", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
+          ["@babel/plugin-transform-react-jsx-development", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
           ["@types/babel__core", null]\
         ],\
         "packagePeers": [\
@@ -578,20 +645,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/plugin-transform-react-pure-annotations", [\
-      ["npm:7.27.1", {\
-        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-pure-annotations-npm-7.27.1-1c3be838d1-34bc090f4a.zip/node_modules/@babel/plugin-transform-react-pure-annotations/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-plugin-transform-react-pure-annotations-npm-7.29.17-e06a463b61-9ee6f77ef7.zip/node_modules/@babel/plugin-transform-react-pure-annotations/",\
         "packageDependencies": [\
-          ["@babel/plugin-transform-react-pure-annotations", "npm:7.27.1"]\
+          ["@babel/plugin-transform-react-pure-annotations", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-pure-annotations-virtual-bb4bb46d9e/0/cache/@babel-plugin-transform-react-pure-annotations-npm-7.27.1-1c3be838d1-34bc090f4a.zip/node_modules/@babel/plugin-transform-react-pure-annotations/",\
+      ["virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-plugin-transform-react-pure-annotations-virtual-44c886d305/0/cache/@babel-plugin-transform-react-pure-annotations-npm-7.29.17-e06a463b61-9ee6f77ef7.zip/node_modules/@babel/plugin-transform-react-pure-annotations/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/helper-annotate-as-pure", "npm:7.27.3"],\
-          ["@babel/helper-plugin-utils", "npm:7.27.1"],\
-          ["@babel/plugin-transform-react-pure-annotations", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
+          ["@babel/helper-annotate-as-pure", "npm:7.29.17"],\
+          ["@babel/helper-plugin-utils", "npm:7.29.17"],\
+          ["@babel/plugin-transform-react-pure-annotations", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
           ["@types/babel__core", null]\
         ],\
         "packagePeers": [\
@@ -602,24 +669,24 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@babel/preset-react", [\
-      ["npm:7.28.5", {\
-        "packageLocation": "./.yarn/cache/@babel-preset-react-npm-7.28.5-c8cf58f638-0d785e708f.zip/node_modules/@babel/preset-react/",\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-preset-react-npm-7.29.17-bf5218a6ff-26ecb5d4cd.zip/node_modules/@babel/preset-react/",\
         "packageDependencies": [\
-          ["@babel/preset-react", "npm:7.28.5"]\
+          ["@babel/preset-react", "npm:7.29.17"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.5", {\
-        "packageLocation": "./.yarn/__virtual__/@babel-preset-react-virtual-8a5a9a1e7a/0/cache/@babel-preset-react-npm-7.28.5-c8cf58f638-0d785e708f.zip/node_modules/@babel/preset-react/",\
+      ["virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17", {\
+        "packageLocation": "./.yarn/__virtual__/@babel-preset-react-virtual-bc0634c025/0/cache/@babel-preset-react-npm-7.29.17-bf5218a6ff-26ecb5d4cd.zip/node_modules/@babel/preset-react/",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/helper-plugin-utils", "npm:7.27.1"],\
-          ["@babel/helper-validator-option", "npm:7.27.1"],\
-          ["@babel/plugin-transform-react-display-name", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.28.0"],\
-          ["@babel/plugin-transform-react-jsx", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
-          ["@babel/plugin-transform-react-jsx-development", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
-          ["@babel/plugin-transform-react-pure-annotations", "virtual:8a5a9a1e7a2607a0a8742f2d7b59f915cff65bcc3b367ecf21daeb4c73b7d2292c427aeba1b7feac6aef129d8ee8d03e8d712f29daf2be57232dbfbb7dc8e8a8#npm:7.27.1"],\
-          ["@babel/preset-react", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.5"],\
+          ["@babel/helper-plugin-utils", "npm:7.29.17"],\
+          ["@babel/helper-validator-option", "npm:7.29.17"],\
+          ["@babel/plugin-transform-react-display-name", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
+          ["@babel/plugin-transform-react-jsx", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
+          ["@babel/plugin-transform-react-jsx-development", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
+          ["@babel/plugin-transform-react-pure-annotations", "virtual:bc0634c0256571d4434cbd9ec6f7de60027a508884fa75a7eddb2b7871c81714a04bd75233091e603163fc54254458a687df1b694e5bef9bde155540c7563379#npm:7.29.17"],\
+          ["@babel/preset-react", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17"],\
           ["@types/babel__core", null]\
         ],\
         "packagePeers": [\
@@ -657,6 +724,16 @@ const RAW_RUNTIME_STATE =
           ["@babel/parser", "npm:7.28.6"],\
           ["@babel/template", "npm:7.28.6"],\
           ["@babel/types", "npm:7.28.6"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-template-npm-7.29.17-200ad75552-bdd1d7316d.zip/node_modules/@babel/template/",\
+        "packageDependencies": [\
+          ["@babel/code-frame", "npm:7.29.17"],\
+          ["@babel/parser", "npm:7.29.17"],\
+          ["@babel/template", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -717,6 +794,20 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:e426afeacf914b5bf58dae7cf7cd76bf78be254e03b94e4a92e9c2b0226626f65c7431ea500d2321d9c0a431f45ed64b60ab02116d77b5064e6e0918b0a30bca#npm:4.3.4"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-traverse-npm-7.29.17-54bfe724cc-e036de50f0.zip/node_modules/@babel/traverse/",\
+        "packageDependencies": [\
+          ["@babel/code-frame", "npm:7.29.17"],\
+          ["@babel/generator", "npm:7.29.17"],\
+          ["@babel/helper-globals", "npm:7.29.17"],\
+          ["@babel/parser", "npm:7.29.17"],\
+          ["@babel/template", "npm:7.29.17"],\
+          ["@babel/traverse", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"],\
+          ["debug", "virtual:e426afeacf914b5bf58dae7cf7cd76bf78be254e03b94e4a92e9c2b0226626f65c7431ea500d2321d9c0a431f45ed64b60ab02116d77b5064e6e0918b0a30bca#npm:4.3.4"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@babel/types", [\
@@ -764,6 +855,15 @@ const RAW_RUNTIME_STATE =
           ["@babel/types", "npm:7.28.6"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:7.29.17", {\
+        "packageLocation": "./.yarn/cache/@babel-types-npm-7.29.17-7d8a04b603-87295718c2.zip/node_modules/@babel/types/",\
+        "packageDependencies": [\
+          ["@babel/helper-string-parser", "npm:7.29.17"],\
+          ["@babel/helper-validator-identifier", "npm:7.29.17"],\
+          ["@babel/types", "npm:7.29.17"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["@brummelte/eslint-config", [\
@@ -771,8 +871,8 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./",\
         "packageDependencies": [\
           ["@babel/core", "npm:7.28.6"],\
-          ["@babel/eslint-parser", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.6"],\
-          ["@babel/preset-react", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.28.5"],\
+          ["@babel/eslint-parser", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17"],\
+          ["@babel/preset-react", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:7.29.17"],\
           ["@brummelte/eslint-config", "workspace:."],\
           ["@rushstack/eslint-patch", "npm:1.15.0"],\
           ["@semantic-release/changelog", "virtual:751fc4c7d1debb5861688caedb34430be81fd9525cdc4eac55f3a211178db10575403edf61b973f9aabc3390f245107df67966b0392c530f17da371e756fa4a8#npm:6.0.3"],\
